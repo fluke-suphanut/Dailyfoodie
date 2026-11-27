@@ -1,5 +1,7 @@
 # Dailyfoodie
 
+![Banner: a shopping cart full of tomatoes, bread, eggs and an apple, with a blank price tag](docs/banner.png)
+
 A small PHP and MySQL shop app with user login, product management, a session cart and checkout.
 
 Portfolio: https://suphanut.pages.dev
