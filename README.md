@@ -110,8 +110,8 @@ All settings are PHP variables in `config.php`. There are no environment variabl
 | `errors.php` | Error list block included by `register.php`. |
 | `style.css` | Styles for the login and register pages. |
 | `assets/` | Bootstrap, Font Awesome Free and the `no-image.png` placeholder. |
-| `upload_image/` | Uploaded product images, with six sample photos. |
-| `docs/` | Image assets for the repository. |
+| `upload_image/` | Uploaded product images, with three sample photos. |
+| `.gitignore` | Files that Git does not track. |
 
 ## Testing & Evaluation
 
@@ -164,6 +164,6 @@ Portfolio: https://suphanut.pages.dev
 
 ## License & Ownership
 
-This repository has no licence file, so default copyright applies. Bootstrap is MIT-licensed (see the header of `assets/css/bootstrap.min.css`). Font Awesome Free has its licence in `assets/fontawesome/LICENSE.txt`. The sample photos in `upload_image/` have no credits or licence information in the repo.
+No licence file; all rights reserved by the author. Bootstrap is MIT-licensed (see the header of `assets/css/bootstrap.min.css`). Font Awesome Free has its licence in `assets/fontawesome/LICENSE.txt`. The sample photos in `upload_image/` have no credits or licence information in the repo.
 
 Maintained by fluke-suphanut.
